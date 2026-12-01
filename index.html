@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="MR-SOFTGROUP-A TUTORS offers quality private lessons in Mathematics, English, Physics, Chemistry and Computer Science.">
+    <title>MR-SOFTGROUP-A TUTORS | Quality Education</title>
+
+    <link rel="stylesheet" href="css/sytle.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                <img src="images/TutorsLogo.png" alt="MR-SOFTGROUP-A TUTORS Logo" class="brand-logo">
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#subjects">Subjects</a></li>
+                <li><a href="#timetable">Timetable</a></li>
+                <li><a href="#fees">Fees</a></li>
+                <li><a href="#team">Developers</a></li>
+                <li><a href="#contact" class="nav-button">Register Now</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- HOMEPAGE / HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+
+            <div class="hero-text">
+                <span class="eyebrow">
+                    WELCOME TO MR-SOFTGROUP-A TUTORS
+                </span>
+
+                <h1>
+                    Unlock Your Potential.
+                    <span>Achieve Academic Excellence.</span>
+                </h1>
+                <p>
+                    Quality private lessons and professional tutoring
+                    designed to help students understand better,
+                    build confidence and achieve outstanding results.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#subjects" class="btn btn-primary">
+                        Explore Subjects
+                    </a>
+
+                    <a href="#contact" class="btn btn-outline">
+                        Register Today
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <h3>5+</h3>
+                        <p>Subjects</p>
+                    </div>
+
+                    <div>
+                        <h3>Flexible</h3>
+                        <p>Class Schedule</p>
+                    </div>
+
+                    <div>
+                        <h3>100%</h3>
+                        <p>Learning Focus</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="learning-card">
+                    <div class="book-icon">📚</div>
+                    <h2>Your Future Starts Here!</h2>
+                    <p>Learn today. Lead tomorrow.</p>
+
+                    <div class="learning-progress">
+                        <span>Learning Progress</span>
+                        <strong>85%</strong>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div></div>
+                    </div>
+
+                    <div class="learning-subjects">
+                        <span>Mathematics</span>
+                        <span>English</span>
+                        <span>Science</span>
+                    </div>
+                </div>
+
+                <div class="floating-note note-one">🎓 Quality Education</div>
+                <div class="floating-note note-two">⭐ Learn with Confidence</div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="section about-section" id="about">
+        <div class="container about-grid">
+
+            <div class="about-visual">
+                <div class="about-icon">🎓</div>
+                <h2>Education is the key to a brighter future.</h2>
+                <p>Building knowledge, confidence and excellence.</p>
+            </div>
+
+            <div class="about-text">
+                <span class="eyebrow">ABOUT US</span>
+                <h2>Helping Students Become Their Best</h2>
+
+                <p>
+                    BrightPath Tutorial Centre is committed to providing
+                    quality educational support through personalised
+                    teaching, practical learning and effective study methods.
+                </p>
+
+                <p>
+                    Our goal is to make learning easier, more interesting
+                    and more effective for students at different academic levels.
+                </p>
+
+                <ul class="check-list">
+                    <li>Experienced and dedicated teaching</li>
+                    <li>Student-focused learning approach</li>
+                    <li>Flexible class arrangements</li>
+                    <li>Regular assessments and feedback</li>
+                </ul>
+
+                <a href="#contact" class="btn btn-primary">Join Our Classes</a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- SUBJECTS SECTION -->
+    <section class="section subjects-section" id="subjects">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="eyebrow">OUR LEARNING PROGRAMMES</span>
+                <h2>Explore Our Subjects</h2>
+                <p>Select a subject below to view its course information.</p>
+            </div>
+
+            <!-- SUBJECT TABS -->
+            <div class="subject-tabs" role="tablist" aria-label="Available subjects">
+
+                <button class="tab-button active" id="tab-mathematics" role="tab" aria-selected="true"
+                    aria-controls="subjectContent" data-subject="mathematics">
+                    Mathematics
+                </button>
+
+                <button class="tab-button" id="tab-english" role="tab" aria-selected="false"
+                    aria-controls="subjectContent" data-subject="english">
+                    English
+                </button>
+
+                <button class="tab-button" id="tab-physics" role="tab" aria-selected="false"
+                    aria-controls="subjectContent" data-subject="physics">
+                    Physics
+                </button>
+
+                <button class="tab-button" id="tab-chemistry" role="tab" aria-selected="false"
+                    aria-controls="subjectContent" data-subject="chemistry">
+                    Chemistry
+                </button>
+
+                <button class="tab-button" id="tab-computer" role="tab" aria-selected="false"
+                    aria-controls="subjectContent" data-subject="computer">
+                    Computer Science
+                </button>
+
+            </div>
+
+            <!-- SUBJECT INFORMATION -->
+            <div class="subject-content" id="subjectContent" role="tabpanel" aria-labelledby="tab-mathematics"
+                tabindex="0">
+
+                <div class="subject-icon" id="subjectIcon">📐</div>
+
+                <div class="subject-details">
+                    <span class="subject-label" id="subjectLevel">
+                        CORE SUBJECT
+                    </span>
+
+                    <h3 id="subjectTitle">Mathematics</h3>
+
+                    <p id="subjectDescription">
+                        Develop strong mathematical skills through
+                        problem-solving, calculations, algebra and geometry.
+                    </p>
+
+                    <h4>What You Will Learn:</h4>
+
+                    <ul class="topic-list" id="subjectTopics">
+                        <li>Algebra and equations</li>
+                        <li>Geometry and trigonometry</li>
+                        <li>Statistics and probability</li>
+                        <li>Calculations and problem-solving</li>
+                    </ul>
+
+                    <a href="#contact" class="btn btn-primary">
+                        Register for This Subject
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- TEACHING METHODS -->
+    <section class="section methods-section">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="eyebrow">OUR APPROACH</span>
+                <h2>How We Make Learning Effective</h2>
+                <p>Our teaching methods are designed to improve understanding and performance.</p>
+            </div>
+
+            <div class="method-grid">
+
+                <div class="method-card">
+                    <div class="method-icon">👨‍🏫</div>
+                    <h3>Personalised Teaching</h3>
+                    <p>Lessons are structured around individual student needs and learning abilities.</p>
+                </div>
+
+                <div class="method-card">
+                    <div class="method-icon">📝</div>
+                    <h3>Practical Exercises</h3>
+                    <p>Students practise with assignments, examples and regular exercises.</p>
+                </div>
+
+                <div class="method-card">
+                    <div class="method-icon">📊</div>
+                    <h3>Regular Assessments</h3>
+                    <p>Progress is monitored through tests, evaluations and feedback.</p>
+                </div>
+
+                <div class="method-card">
+                    <div class="method-icon">💡</div>
+                    <h3>Interactive Learning</h3>
+                    <p>We encourage questions, discussions and active student participation.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- TIMETABLE SECTION -->
+    <section class="section timetable-section" id="timetable">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="eyebrow">CLASS PROGRAMME</span>
+                <h2>Our Class Timetable</h2>
+                <p>View our sample weekly lesson schedule.</p>
+            </div>
+
+            <div class="table-wrapper">
+                <table class="timetable">
+                    <thead>
+                        <tr>
+                            <th>Day</th>
+                            <th>Morning</th>
+                            <th>Afternoon</th>
+                            <th>Evening</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Monday</td>
+                            <td>Mathematics</td>
+                            <td>English</td>
+                            <td>Computer Science</td>
+                        </tr>
+
+                        <tr>
+                            <td>Tuesday</td>
+                            <td>Physics</td>
+                            <td>Chemistry</td>
+                            <td>Mathematics</td>
+                        </tr>
+
+                        <tr>
+                            <td>Wednesday</td>
+                            <td>English</td>
+                            <td>Computer Science</td>
+                            <td>Physics</td>
+                        </tr>
+
+                        <tr>
+                            <td>Thursday</td>
+                            <td>Mathematics</td>
+                            <td>Chemistry</td>
+                            <td>English</td>
+                        </tr>
+
+                        <tr>
+                            <td>Friday</td>
+                            <td>Computer Science</td>
+                            <td>Physics</td>
+                            <td>Revision</td>
+                        </tr>
+
+                        <tr>
+                            <td>Saturday</td>
+                            <td>Revision</td>
+                            <td>Practice Tests</td>
+                            <td>Free</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p class="table-note">
+                Note: This is a sample timetable. Actual lesson times can
+                be arranged based on student availability.
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- TUITION FEES SECTION -->
+    <section class="section fees-section" id="fees">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="eyebrow">AFFORDABLE LEARNING</span>
+                <h2>Our Tuition Fees</h2>
+                <p>Choose a learning package that suits your needs.</p>
+            </div>
+
+            <div class="fees-grid">
+
+                <div class="fee-card">
+                    <div class="fee-icon">📖</div>
+                    <h3>Single Subject</h3>
+                    <p class="fee-amount">₦15,000 <span>/ month</span></p>
+                    <p>Focus on one subject of your choice.</p>
+
+                    <ul>
+                        <li>One selected subject</li>
+                        <li>Weekly lessons</li>
+                        <li>Practice exercises</li>
+                        <li>Progress monitoring</li>
+                    </ul>
+
+                    <a href="#contact" class="btn btn-outline fee-button">
+                        Register Now
+                    </a>
+                </div>
+
+                <div class="fee-card featured">
+                    <span class="popular-label">POPULAR PACKAGE</span>
+                    <div class="fee-icon">📚</div>
+                    <h3>Three Subjects</h3>
+                    <p class="fee-amount">₦35,000 <span>/ month</span></p>
+                    <p>Study three subjects at an affordable rate.</p>
+
+                    <ul>
+                        <li>Three selected subjects</li>
+                        <li>Structured weekly lessons</li>
+                        <li>Assignments and tests</li>
+                        <li>Progress monitoring</li>
+                    </ul>
+
+                    <a href="#contact" class="btn btn-primary fee-button">
+                        Register Now
+                    </a>
+                </div>
+
+                <div class="fee-card">
+                    <div class="fee-icon">🏆</div>
+                    <h3>All Subjects</h3>
+                    <p class="fee-amount">₦50,000 <span>/ month</span></p>
+                    <p>Complete academic support across all five subjects.</p>
+
+                    <ul>
+                        <li>All five subjects</li>
+                        <li>Comprehensive lessons</li>
+                        <li>Practice and revision</li>
+                        <li>Regular assessments</li>
+                    </ul>
+
+                    <a href="#contact" class="btn btn-outline fee-button">
+                        Register Now
+                    </a>
+                </div>
+
+            </div>
+
+            <p class="table-note">
+                Note: These are demonstration fees and can be adjusted
+                to reflect the tutorial centre's actual prices.
+            </p>
+
+        </div>
+    </section>
+
+
+
+    <!-- DEVELOPMENT TEAM SECTION -->
+    <section class="section team-section" id="team">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="eyebrow">THE PEOPLE BEHIND THE PROJECT</span>
+                <h2>Meet the Developers</h2>
+                <p>
+                    Proudly designed and developed by Group A
+                    as part of our web development project.
+                </p>
+            </div>
+
+            <div class="team-grid">
+
+                <!-- DEVELOPER 1 -->
+                <div class="team-card">
+                    <div class="developer-avatar">KV</div>
+                    <h3>KAADUM VICTOR TANADEEBABARI</h3>
+                    <span class="team-role">Group A Developer</span>
+                </div>
+
+                <!-- DEVELOPER 2 -->
+                <div class="team-card">
+                    <div class="developer-avatar">BB</div>
+                    <h3>BEKE BLESSING BURABARI</h3>
+                    <span class="team-role">Group A Developer</span>
+                </div>
+
+                <!-- DEVELOPER 3 -->
+                <div class="team-card">
+                    <div class="developer-avatar">NL</div>
+                    <h3>NPINNE LEBARI</h3>
+                    <span class="team-role">Group A Developer</span>
+                </div>
+
+            </div>
+
+            <div class="team-credit">
+                <h3>GROUP A</h3>
+                <p>
+                    Three Minds. One Vision. One Successful Project.
+                </p>
+                <span>MR-SOFTGROUP-A TUTORS WEBSITE DEVELOPMENT TEAM</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- REGISTRATION SECTION -->
+    <section class="section registration-section" id="contact">
+        <div class="container registration-grid">
+
+            <div class="registration-info">
+                <span class="eyebrow">GET STARTED TODAY</span>
+
+                <h2>Take the First Step Towards Academic Excellence.</h2>
+
+                <p>
+                    Complete the registration form to express your interest
+                    in our tutorial programmes. We will contact you with
+                    further registration information.
+                </p>
+
+                <div class="contact-detail">
+                    <span>📍</span>
+                    <div>
+                        <h4>Our Location</h4>
+                        <p>Port Harcourt, Rivers State, Nigeria</p>
+                    </div>
+                </div>
+
+                <div class="contact-detail">
+                    <span>📞</span>
+                    <div>
+                        <h4>Phone Number</h4>
+                        <p>+234 800 000 0000</p>
+                    </div>
+                </div>
+
+                <div class="contact-detail">
+                    <span>✉️</span>
+                    <div>
+                        <h4>Email Address</h4>
+                        <p>info@brightpath.com</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="form-container">
+                <h3>Student Registration Form</h3>
+                <p>Fill in your details below.</p>
+
+                <form id="registrationForm">
+
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required
+                            minlength="3">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="studentLevel">Academic Level</label>
+                        <select id="studentLevel" name="studentLevel" required>
+                            <option value="">Select academic level</option>
+                            <option value="Primary School">Primary School</option>
+                            <option value="Junior Secondary">Junior Secondary</option>
+                            <option value="Senior Secondary">Senior Secondary</option>
+                            <option value="University">University</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subjectChoice">Preferred Subject</label>
+                        <select id="subjectChoice" name="subjectChoice" required>
+                            <option value="">Select a subject</option>
+                            <option value="Mathematics">Mathematics</option>
+                            <option value="English">English</option>
+                            <option value="Physics">Physics</option>
+                            <option value="Chemistry">Chemistry</option>
+                            <option value="Computer Science">Computer Science</option>
+                            <option value="All Subjects">All Subjects</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Additional Information</label>
+                        <textarea id="message" name="message" placeholder="Tell us about your learning needs..."
+                            rows="4"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary submit-button">
+                        Submit Registration
+                    </button>
+
+                    <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
+
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div>
+                <a href="#home" class="logo">
+                    <img src="images/logo.png" alt="MR-SOFTGROUP-A TUTORS Logo" class="brand-logo">
+                </a>
+
+                <p>Empowering students through quality education.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#subjects">Subjects</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>
+                &copy; <span id="currentYear"></span>
+                MR-SOFTGROUP-A TUTORS. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
